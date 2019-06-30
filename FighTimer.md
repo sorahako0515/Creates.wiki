@@ -5,9 +5,13 @@
 ***
 
 FighTimerはワンタップでタイマーを起動して記録することができるアプリケーションです。
+
+
 カテゴリ別に記録した時間をグラフで一覧できます。
 
 ## 使い方
+
+<img src="https://raw.githubusercontent.com/sorahako0515/Creates/master/FighTimer/info/img1.png" width="320px">
 
 ・「はじめる」ボタンを押すとタイマーが起動します。
 
