@@ -28,13 +28,17 @@ FighTimerはワンタップでタイマーを起動して記録することが�
 
 ・「再開」でタイマーが再度起動します。
 
+　緑の時計マークでタイマーをリセットできます。
+
 　「おしまい」でタイマーの結果を記録する画面に移ります。
 
-　緑の時計マークでタイマーをリセットさせます。
+<img src="https://raw.githubusercontent.com/sorahako0515/Creates/master/FighTimer/info/category1.png" width="320px">
 
 ・記録のためにカテゴリの登録が必要です。
 
 　「カテゴリ」の項目を選択すると、カテゴリ選択画面が起動します。
+
+<img src="https://raw.githubusercontent.com/sorahako0515/Creates/master/FighTimer/info/category2.png" width="320px">
 
 　右下の「＋」ボタンからカテゴリを登録します。
 
@@ -61,3 +65,6 @@ FighTimerはワンタップでタイマーを起動して記録することが�
 
 ・カテゴリごとの今までの累計時間の内訳を見ることができます。
 
+<img src="https://raw.githubusercontent.com/sorahako0515/Creates/master/FighTimer/info/graph3.png" width="320px">
+
+・カレンダー上で記録情報を閲覧できます。
